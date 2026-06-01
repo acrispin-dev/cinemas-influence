@@ -1,0 +1,92 @@
+[
+    {
+        "provincia": "LIMA",
+        "capital": "Lima",
+        "lat": -12.0459345,
+        "lon": -77.030566
+    },
+    {
+        "provincia": "CALLAO",
+        "capital": "Callao",
+        "lat": -12.0597645,
+        "lon": -77.1467292
+    },
+    {
+        "provincia": "HUANCAYO",
+        "capital": "Huancayo",
+        "lat": -11.9490305,
+        "lon": -75.2826816
+    },
+    {
+        "provincia": "PIURA",
+        "capital": "Piura",
+        "lat": -5.1971233,
+        "lon": -80.6266177
+    },
+    {
+        "provincia": "TRUJILLO",
+        "capital": "Trujillo",
+        "lat": -8.0918483,
+        "lon": -78.9610209
+    },
+    {
+        "provincia": "HUANUCO",
+        "capital": "Huanuco",
+        "lat": -9.9294557,
+        "lon": -76.2397282
+    },
+    {
+        "provincia": "CA\u00d1ETE",
+        "capital": "San Vicente de Ca\u00f1ete",
+        "lat": -13.0777811,
+        "lon": -76.3874339
+    },
+    {
+        "provincia": "CAJAMARCA",
+        "capital": "Cajamarca",
+        "lat": -7.1570167,
+        "lon": -78.5174337
+    },
+    {
+        "provincia": "CHICLAYO",
+        "capital": "Chiclayo",
+        "lat": -6.835807,
+        "lon": -79.9357294
+    },
+    {
+        "provincia": "CUSCO",
+        "capital": "Cusco",
+        "lat": -13.5167674,
+        "lon": -71.9787787
+    },
+    {
+        "provincia": "SAN ROMAN",
+        "capital": "Juliaca",
+        "lat": -15.4932157,
+        "lon": -70.1355925
+    },
+    {
+        "provincia": "CORONEL PORTILLO",
+        "capital": "Pucallpa",
+        "lat": -8.3831994,
+        "lon": -74.5322681
+    },
+    {
+        "provincia": "PUNO",
+        "capital": "Puno",
+        "lat": -16.2442805,
+        "lon": -69.0926829
+    },
+    {
+        "provincia": "TACNA",
+        "capital": "Tacna",
+        "lat": -17.4746436,
+        "lon": -70.0321323
+    },
+    {
+        "provincia": "AREQUIPA",
+        "capital": "Arequipa",
+        "lat": -16.3988333,
+        "lon": -71.5369705
+    }
+]
